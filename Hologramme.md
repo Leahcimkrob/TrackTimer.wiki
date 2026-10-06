@@ -29,3 +29,5 @@ Das Löschwerkzeug erhältst du über den Löschbutton oder `/tt hologram remove
 Über die Config-GUI lassen sich die Hologramm-Einstellungen ändern. Beim Schließen werden die Hologramme aktualisiert, wenn dort Einstellungen geändert wurden.
 
 Mit `/tt hologram reload` kannst du die Einstellungen neu laden und die Hologramme aktualisieren. Verfügbare Provider-Einstellungen sind `auto`, `cmi` und `decentholograms`. `auto` verwendet CMI, wenn verfügbar, andernfalls DecentHolograms. Spielerköpfe neben den Namen werden bei CMI unterstützt.
+
+Bei fehlenden Schriftbibliotheken unter Linux siehe [FAQ: CMI-Hologramme unter Linux](FAQ-Deutsch).

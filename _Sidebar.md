@@ -7,11 +7,13 @@
   - [Befehle](Befehle)
   - [Berechtigungen](Berechtigungen)
   - [Hologramme](Hologramme)
+  - [FAQ](FAQ-Deutsch)
 - English
   - [Overview](English)
   - [Install and first steps](Install-English)
   - [Commands](Commands)
   - [Permissions](Permissions)
   - [Holograms](Holograms)
+  - [FAQ](FAQ-English)
 
 [GitHub](https://github.com/Leahcimkrob/TrackTimer)

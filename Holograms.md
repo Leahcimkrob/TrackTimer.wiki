@@ -29,3 +29,5 @@ Use the removal button or `/tt hologram remove` to receive the removal tool.
 Use the configuration GUI to change hologram settings. Closing it updates holograms if those settings were changed.
 
 Use `/tt hologram reload` to reload settings and update holograms. Available provider settings are `auto`, `cmi` and `decentholograms`. `auto` uses CMI when available, otherwise DecentHolograms. Player heads beside names are supported with CMI.
+
+For missing font libraries on Linux, see [FAQ: CMI holograms on Linux](FAQ-English).

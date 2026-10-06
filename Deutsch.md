@@ -48,3 +48,4 @@ Die aktuelle Version verwendet **Paper API 26.2** und **Java 25**.
 - [Befehlsübersicht](Befehle)
 - [Berechtigungen](Berechtigungen)
 - [Hologramme](Hologramme)
+- [FAQ](FAQ-Deutsch)
