@@ -1,0 +1,31 @@
+# Hologramme
+
+[Übersicht](Deutsch) · [Befehle](Befehle) · [English](Holograms)
+
+## Voraussetzungen
+
+Für Hologramme wird **CMI** oder **DecentHolograms** benötigt. Ohne einen verfügbaren Provider funktioniert TrackTimer weiterhin; Hologramm-Buttons und der Hologramm-Befehl sind dann nicht verfügbar. Zum Erstellen und Entfernen wird `tracktimer.command.hologram` benötigt.
+
+## Hologramm erstellen
+
+In der TopTen-GUI gibt es getrennte Buttons für normale Rennen und Ampel-Rennen. Der jeweilige Button gibt dir das Platzierungswerkzeug.
+
+Alternativ erhältst du es mit `/tt hologram add <event>` für normale Rennen oder `/tt hologram add <event> <datum> [uhrzeit]` für Ampel-Rennen. Datumsformat und Beispiele stehen in der [Befehlsübersicht](Befehle). Die Ergebnisse beider Rennarten bleiben getrennt.
+
+Mit dem Platzierungswerkzeug wird zuerst die obere linke, dann die untere rechte Ecke einer Wandfläche markiert. Das Hologramm erscheint vor den Blöcken, bleibt fest ausgerichtet und wird an die markierte Fläche angepasst. Mehrere Hologramme derselben Strecke sind möglich, beispielsweise an der Strecke und am Eventspawn.
+
+Die Hologramme werden in der TrackTimer-Datenbank gespeichert und nach abgeschlossenen Rennen aktualisiert. Die Anzahl der angezeigten Ergebnisse ist einstellbar.
+
+## Hologramm entfernen
+
+Das Löschwerkzeug erhältst du über den Löschbutton oder `/tt hologram remove`.
+
+- **Linksklick** auf einen Block innerhalb der Hologrammfläche entfernt das Hologramm auf deiner Seite der Wand.
+- **Rechtsklick** beendet die Verwendung des Werkzeugs.
+- Nach einer einstellbaren Zeit ohne Benutzung verschwindet das Werkzeug automatisch; standardmäßig nach 10 Sekunden.
+
+## Einstellungen und Aktualisierung
+
+Über die Config-GUI lassen sich die Hologramm-Einstellungen ändern. Beim Schließen werden die Hologramme aktualisiert, wenn dort Einstellungen geändert wurden.
+
+Mit `/tt hologram reload` kannst du die Einstellungen neu laden und die Hologramme aktualisieren. Verfügbare Provider-Einstellungen sind `auto`, `cmi` und `decentholograms`. `auto` verwendet CMI, wenn verfügbar, andernfalls DecentHolograms. Spielerköpfe neben den Namen werden bei CMI unterstützt.

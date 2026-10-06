@@ -47,3 +47,4 @@ Die aktuelle Version verwendet **Paper API 26.2** und **Java 25**.
 - [Install und erste Schritte](Install-Deutsch)
 - [Befehlsübersicht](Befehle)
 - [Berechtigungen](Berechtigungen)
+- [Hologramme](Hologramme)
