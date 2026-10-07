@@ -20,6 +20,7 @@ Alle Beispiele verwenden `/tt`, den Alias für `/tracktimer`. `<...>` kennzeichn
 | `/tt reload` | Konfiguration, Sprachdateien und GUI-Einstellungen neu laden. | `tracktimer.command.reload` |
 | `/tt convert <sqlite\|mysql> <sqlite\|mysql>` | Daten zwischen SQLite und MySQL kopieren. | `tracktimer.command.convert` |
 | `/tt hologram add <event> [date [time]]` | Werkzeug zum Platzieren eines Hologramms erhalten. | `tracktimer.command.hologram` |
+| `/tt hologram addlive <event>` | Werkzeug zum Platzieren eines Livehologramms erhalten. | `tracktimer.command.hologram` |
 | `/tt hologram remove` | Hologramm-Löschwerkzeug erhalten. | `tracktimer.command.hologram` |
 | `/tt hologram reload` | Hologramm-Einstellungen neu laden und Hologramme aktualisieren. | `tracktimer.command.hologram` |
 
@@ -58,7 +59,9 @@ Datumsformat: `YYYY-MM-DD`; Zeitformat: `HH:mm` oder `HH:mm:ss`, in der Zeitzone
 
 Der Befehl `hologram` ist nur verfügbar, wenn ein unterstützter Hologramm-Provider (CMI oder DecentHolograms) verfügbar ist. `hologram add` gibt das Platzierungswerkzeug, `hologram remove` das Löschwerkzeug.
 
-`overview`, `editor`, `config`, `leave`, `hologram add` und `hologram remove` müssen von einem Spieler im Spiel ausgeführt werden. Die anderen aufgeführten Befehle sind auch über die Konsole nutzbar.
+`hologram addlive` erstellt ein Livehologramm mit Teilnehmern, Platzierung, Runde und Gesamtzeit. Platziere es mit dem Werkzeug durch Markieren der oberen linken und unteren rechten Ecke. Das Aktualisierungsintervall und die Anzeigedauer der letzten Ergebnisse stellst du über Config oder Config-GUI ein.
+
+`overview`, `editor`, `config`, `leave`, `hologram add`, `hologram addlive` und `hologram remove` müssen von einem Spieler im Spiel ausgeführt werden. Die anderen aufgeführten Befehle sind auch über die Konsole nutzbar.
 
 ## Datenbank kopieren
 

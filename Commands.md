@@ -20,6 +20,7 @@ All examples use `/tt`, the alias for `/tracktimer`. `<...>` marks required argu
 | `/tt reload` | Reload configuration, language files and GUI settings. | `tracktimer.command.reload` |
 | `/tt convert <sqlite\|mysql> <sqlite\|mysql>` | Copy data between SQLite and MySQL. | `tracktimer.command.convert` |
 | `/tt hologram add <event> [date [time]]` | Receive the hologram placement tool. | `tracktimer.command.hologram` |
+| `/tt hologram addlive <event>` | Receive the live hologram placement tool. | `tracktimer.command.hologram` |
 | `/tt hologram remove` | Receive the hologram removal tool. | `tracktimer.command.hologram` |
 | `/tt hologram reload` | Reload hologram settings and update holograms. | `tracktimer.command.hologram` |
 
@@ -58,7 +59,9 @@ Date format: `YYYY-MM-DD`; time format: `HH:mm` or `HH:mm:ss`, using the server'
 
 The `hologram` command is available only when a supported hologram provider (CMI or DecentHolograms) is available. `hologram add` gives you the placement tool; `hologram remove` gives you the removal tool.
 
-`overview`, `editor`, `config`, `leave`, `hologram add` and `hologram remove` must be used by a player in-game. The other listed commands also work from the console.
+`hologram addlive` creates a live hologram showing participants, positions, laps and elapsed times. Use the tool to mark the upper-left and lower-right corners. Configure the refresh interval and final standings retention in the config or configuration GUI.
+
+`overview`, `editor`, `config`, `leave`, `hologram add`, `hologram addlive` and `hologram remove` must be used by a player in-game. The other listed commands also work from the console.
 
 ## Database copying
 

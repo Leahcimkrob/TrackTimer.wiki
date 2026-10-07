@@ -16,6 +16,14 @@ Use the placement tool to select the upper-left and lower-right corners of a wal
 
 Holograms are stored in TrackTimer's database and update after completed races. The number of displayed results is configurable.
 
+## Live holograms
+
+A live hologram shows current participants, their position, player head and name, current lap and total elapsed time. In normal races, a driver appears after crossing a start trigger. In redstone races, the redstone signal starts the session first; drivers appear after crossing an activated start trigger. The title identifies the race mode.
+
+Create a live hologram in the event editor or use `/tt hologram addlive <event>`. The command gives you the placement tool, which uses the same area selection as results holograms. See [Commands](Commands) for details.
+
+The refresh interval is configurable and defaults to 10 ticks (0.5 seconds). Final standings remain visible for 10 minutes by default, unless a new race starts first. Both values can be changed in the configuration GUI; the retention duration changes in 0.5-minute steps. Player heads are displayed with CMI.
+
 ## Remove a hologram
 
 Use the removal button or `/tt hologram remove` to receive the removal tool.
