@@ -20,6 +20,8 @@ Holograms are stored in TrackTimer's database and update after completed races. 
 
 A live hologram shows current participants, their position, player head and name, current lap and total elapsed time. In normal races, a driver appears after crossing a start trigger. In redstone races, the redstone signal starts the session first; drivers appear after crossing an activated start trigger. The title identifies the race mode.
 
+Standings follow race progress: drivers with more completed laps rank first. The start trigger marks the race start or a driver's entry into a redstone race. Crossing the finish trigger completes a lap and advances the lap count. Within the same lap, the driver who reached the furthest checkpoint ranks first. If drivers reached the same checkpoint in the same lap, the one who reached that progress point first ranks higher. The start or finish trigger passage time is used as the progress time until a checkpoint in the current lap is reached.
+
 Create a live hologram in the event editor or use `/tt hologram addlive <event>`. The command gives you the placement tool, which uses the same area selection as results holograms. See [Commands](Commands) for details.
 
 The refresh interval is configurable and defaults to 10 ticks (0.5 seconds). Final standings remain visible for 10 minutes by default, unless a new race starts first. Both values can be changed in the configuration GUI; the retention duration changes in 0.5-minute steps. Player heads are displayed with CMI.

@@ -20,6 +20,8 @@ Die Hologramme werden in der TrackTimer-Datenbank gespeichert und nach abgeschlo
 
 Ein Livehologramm zeigt während eines laufenden Rennens die Teilnehmer mit Platzierung, Spielerkopf und Name, aktueller Runde und Gesamtzeit. Bei normalen Rennen wird ein Fahrer beim Überfahren eines Starttriggers erfasst. Bei Ampel-Rennen startet zuerst das Redstonesignal; anschließend erscheinen die Fahrer beim Überfahren eines aktivierten Starttriggers. Der Titel unterscheidet die beiden Modi.
 
+Die Reihenfolge richtet sich nach dem Rennfortschritt: Fahrer mit mehr absolvierten Runden stehen vorne. Der Starttrigger markiert den Beginn des Rennens beziehungsweise den Einstieg des Fahrers ins Ampelrennen. Das Überqueren des Zieltriggers schließt eine Runde ab und erhöht den Rundenzähler. Bei gleicher Rundenzahl liegt der Fahrer vorne, der den weiter fortgeschrittenen Checkpoint erreicht hat. Haben mehrere Fahrer denselben Checkpoint in derselben Runde erreicht, zählt, wer den jeweiligen Fortschritt zuerst erzielt hat. Die Zeit am Start- oder Zieltrigger dient dabei als Fortschrittszeit, wenn noch kein Checkpoint der aktuellen Runde erreicht wurde.
+
 Du kannst ein Livehologramm im Event-Editor oder mit `/tt hologram addlive <event>` anlegen. Der Befehl verwendet das Platzierungswerkzeug mit derselben Flächenmarkierung wie die Ergebnis-Hologramme. Für die Funktionsdetails siehe [Befehle](Befehle).
 
 Das Aktualisierungsintervall ist in der Config einstellbar und beträgt standardmäßig 10 Ticks (0,5 Sekunden). Die letzte Ergebnisanzeige bleibt standardmäßig 10 Minuten stehen. Ein neuer Start ersetzt sie vorher. Beide Werte lassen sich über die Config-GUI anpassen; die Anzeigedauer wird dort in 0,5-Minuten-Schritten eingestellt. Spielerköpfe werden mit CMI angezeigt.
