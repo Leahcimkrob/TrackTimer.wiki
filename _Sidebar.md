@@ -8,7 +8,7 @@
   - [Berechtigungen](Berechtigungen)
   - [Hologramme](Hologramme)
   - [FAQ](FAQ-Deutsch)
-  - [Plugin-API](API)
+  - [Plugin-API](API-Deutsch)
 - English
   - [Overview](English)
   - [Install and first steps](Install-English)
@@ -16,6 +16,6 @@
   - [Permissions](Permissions)
   - [Holograms](Holograms)
   - [FAQ](FAQ-English)
-  - [Plugin API](API)
+  - [Plugin API](API-English)
 
 [GitHub](https://github.com/Leahcimkrob/TrackTimer)
