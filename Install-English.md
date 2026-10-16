@@ -1,5 +1,7 @@
 # Install – English
 
+**Documents version 1.3**
+
 [Overview](English) · [Commands](Commands) · [Permissions](Permissions) · [Deutsch](Install-Deutsch)
 
 ## Requirements
@@ -27,13 +29,14 @@ For a normal track with three laps:
 /tt create Speedway 3 player
 ```
 
-For a track with a shared redstone start:
+For a shared signal start or a traffic-light start:
 
 ```text
-/tt create Ampelstrecke 3 signal
+/tt create Signaltrack 3 signal
+/tt create TrafficLightTrack 3 traffic_light
 ```
 
-`player` gives each player an individual start time. `signal` uses the shared start time of the redstone signal. `/tt` is the default alias for `/tracktimer`.
+`player` gives each player an individual start time. `signal` uses the shared start time of the redstone signal. `traffic_light` runs a traffic-light sequence. You can change the start mode later in the event editor. `/tt` is the default alias for `/tracktimer`.
 
 ### 2. Place triggers
 
@@ -42,11 +45,11 @@ For a track with a shared redstone start:
 3. Type `exit` in chat to finish the selection. The tool is removed and `exit` is not sent to public chat.
 4. Add checkpoints if needed. All blocks placed during one tool selection belong to the same checkpoint. For example, mark four blocks across the track for checkpoint 1. After `exit`, the next selection uses the next higher checkpoint number.
 5. Use the finish trigger tool to mark the finish line and end the selection with `exit`.
-6. For a redstone track, also place the redstone trigger for the start signal.
+6. For a signal start, place the redstone signal trigger. For a traffic-light start, select the traffic-light tool in the trigger editor, left-click an empty anchor block, then type `exit`. The tool places five traffic-light heads. Power the anchor block with redstone to start the sequence.
 
 ### 3. Drive your first lap
 
-In a normal race, the timer starts when you cross a start trigger. In a redstone race, activate the redstone signal first, then cross the start. All participants receive the shared start time.
+With a player start, the timer begins when you cross a start trigger. A signal start gives all participants the shared signal time. With a traffic-light start, the redstone signal begins the countdown; after release, each run begins when the player crosses the start line. An early crossing aborts the sequence. Signal and traffic-light starts appear together as redstone races.
 
 Pass checkpoints in numerical order. Only then does crossing the finish line count a lap. The run ends once the configured number of laps has been completed.
 
@@ -54,6 +57,6 @@ The running time appears in the boss bar; checkpoint split times appear in the a
 
 ### 4. View results
 
-`/tt overview` opens the track and results overview. `/tt topten Speedway` displays normal race results in chat. Add a date to select redstone race results. See [Commands](Commands) for syntax and additional commands.
+`/tt overview` opens the track and results overview. `/tt topten Speedway` displays normal player starts in chat; add a date to select signal and traffic-light results in the redstone category. See [Commands](Commands) for syntax and additional commands.
 
 Use `/tt help` to see the commands you have permission to use.

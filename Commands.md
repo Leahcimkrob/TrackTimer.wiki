@@ -12,7 +12,7 @@ All examples use `/tt`, the alias for `/tracktimer`. `<...>` marks required argu
 | `/tt topten <event> [date [time]]` | Display race results in chat. | `tracktimer.command.topten` |
 | `/tt editor` | Open the event editor. | `tracktimer.command.editor` |
 | `/tt config` | Open the settings GUI. | `tracktimer.command.config` |
-| `/tt create <event> <laps> <player\|signal>` | Create an event. | `tracktimer.command.create` |
+| `/tt create <event> <laps> <player\|signal\|traffic_light>` | Create an event. | `tracktimer.command.create` |
 | `/tt delete <event>` | Delete an event. | `tracktimer.command.delete` |
 | `/tt delete <event> <confirm\|cancel>` | Confirm or cancel the pending operation. | `tracktimer.command.delete` |
 | `/tt reset <event>` | Reset an event's race results. | `tracktimer.command.reset` |
@@ -26,9 +26,9 @@ All examples use `/tt`, the alias for `/tracktimer`. `<...>` marks required argu
 
 ## Race types and dates
 
-For `topten` and `hologram add`, **without a date** selects normal races (`is_redstone = 0`). **With a date** selects redstone races (`is_redstone = 1`) on that day. An optional time narrows the selection to a particular start. The categories remain separate, regardless of the event's current start mode.
+For `topten` and `hologram add`, **without a date** selects normal player starts (`is_redstone = 0`). **With a date** selects redstone races (`is_redstone = 1`): signal and traffic-light starts share this category. An optional time narrows the selection to a start. Results retain their original race type if the event's start mode is changed later.
 
-Date format: `YYYY-MM-DD`; time format: `HH:mm` or `HH:mm:ss`, using the server's time zone. Tab completion suggests available events and redstone race start dates.
+Date format: `YYYY-MM-DD`; time format: `HH:mm` or `HH:mm:ss`, using the server's time zone. Tab completion suggests events and redstone start times. In the event overview, left-click on a traffic-light event opens the redstone race selection; shift-left-click opens normal TopTen results.
 
 ```text
 /tt topten Speedway
@@ -39,11 +39,12 @@ Date format: `YYYY-MM-DD`; time format: `HH:mm` or `HH:mm:ss`, using the server'
 
 ## Creating events
 
-`laps` must be at least 1. `player` selects an individual player start; `signal` selects a shared redstone start.
+`laps` must be at least 1. `player` selects an individual player start, `signal` a shared redstone start, and `traffic_light` a traffic-light start.
 
 ```text
 /tt create Speedway 3 player
-/tt create Ampelstrecke 5 signal
+/tt create Signaltrack 5 signal
+/tt create TrafficLightTrack 5 traffic_light
 ```
 
 ## Deleting and resetting

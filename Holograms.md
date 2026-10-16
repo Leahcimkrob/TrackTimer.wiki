@@ -8,9 +8,9 @@ Holograms require **CMI** or **DecentHolograms**. TrackTimer works without an av
 
 ## Create a hologram
 
-The TopTen GUI has separate buttons for normal race and redstone race holograms. Each button gives you the placement tool for that category.
+The TopTen GUI has separate buttons for normal race and redstone race holograms. Redstone races include both signal and traffic-light starts. Each button gives you the placement tool for that category.
 
-Alternatively, use `/tt hologram add <event>` for normal races or `/tt hologram add <event> <date> [time]` for redstone races. See [Commands](Commands) for date formats and examples. Results from the two race types remain separate.
+Alternatively, use `/tt hologram add <event>` for normal player starts or `/tt hologram add <event> <date> [time]` for redstone races. Signal and traffic-light starts share this results category; normal races remain separate. See [Commands](Commands) for date formats and examples.
 
 Use the placement tool to select the upper-left and lower-right corners of a wall area. The hologram appears in front of the blocks, remains fixed in direction and is sized to the selected area. You can place multiple holograms for the same track, for example at the track and at the event spawn.
 
@@ -18,7 +18,7 @@ Holograms are stored in TrackTimer's database and update after completed races. 
 
 ## Live holograms
 
-A live hologram shows current participants, their position, player head and name, current lap and total elapsed time. In normal races, a driver appears after crossing a start trigger. In redstone races, the redstone signal starts the session first; drivers appear after crossing an activated start trigger. The title identifies the race mode.
+A live hologram shows current participants, their position, player head and name, current lap and total elapsed time. In normal races, a driver appears after crossing a start trigger. With signal and traffic-light starts, drivers appear after crossing an activated start. Both modes use the shared title “Redstone-start race”.
 
 Standings follow race progress: drivers with more completed laps rank first. The start trigger marks the race start or a driver's entry into a redstone race. Crossing the finish trigger completes a lap and advances the lap count. Within the same lap, the driver who reached the furthest checkpoint ranks first. If drivers reached the same checkpoint in the same lap, the one who reached that progress point first ranks higher. The start or finish trigger passage time is used as the progress time until a checkpoint in the current lap is reached.
 

@@ -1,5 +1,7 @@
 # Install – Deutsch
 
+**Dokumentiert Version 1.3**
+
 [Übersicht](Deutsch) · [Befehle](Befehle) · [Berechtigungen](Berechtigungen) · [English](Install-English)
 
 ## Voraussetzungen
@@ -27,13 +29,14 @@ Für eine normale Strecke mit drei Runden:
 /tt create Speedway 3 player
 ```
 
-Für eine Strecke mit gemeinsamem Redstone-Start:
+Für einen gemeinsamen Signalstart oder einen Ampelstart:
 
 ```text
-/tt create Ampelstrecke 3 signal
+/tt create Signalstrecke 3 signal
+/tt create Ampelstrecke 3 traffic_light
 ```
 
-`player` bedeutet, dass jeder Spieler seine eigene Startzeit erhält. Bei `signal` gilt die gemeinsame Startzeit des Redstone-Signals. `/tt` ist der Standardalias für `/tracktimer`.
+`player` bedeutet, dass jeder Spieler seine eigene Startzeit erhält. Bei `signal` gilt die gemeinsame Startzeit des Redstone-Signals. `traffic_light` startet eine Ampelsequenz. Du kannst den Startmodus später im Event-Editor wechseln. `/tt` ist der Standardalias für `/tracktimer`.
 
 ### 2. Trigger setzen
 
@@ -42,11 +45,11 @@ Für eine Strecke mit gemeinsamem Redstone-Start:
 3. `exit` im Chat eingeben, um die Auswahl zu beenden. Das Werkzeug wird entfernt und `exit` nicht öffentlich gesendet.
 4. Bei Bedarf Checkpoints setzen. Alle während einer Werkzeug-Auswahl gesetzten Blöcke gehören zum selben Checkpoint. So kannst du beispielsweise vier Blöcke für Checkpoint 1 über die Streckenbreite markieren. Nach `exit` beginnt die nächste Auswahl mit der nächsthöheren Checkpoint-Nummer.
 5. Mit dem Zieltrigger-Werkzeug die Ziellinie festlegen und die Auswahl mit `exit` beenden.
-6. Bei einer Ampelstrecke zusätzlich den Redstone-Trigger für das Startsignal setzen.
+6. Für einen Signalstart den Redstone-Signaltrigger setzen. Bei einem Ampelstart im Trigger-Editor das Ampelwerkzeug wählen, mit Linksklick einen freien Ankerblock markieren und mit `exit` abschließen. Das Werkzeug setzt fünf Ampelköpfe. Der Ankerblock löst die Sequenz bei einem Redstone-Signal aus.
 
 ### 3. Die erste Runde fahren
 
-Bei einem normalen Rennen startet die Zeit beim Überqueren eines Start-Triggers. Bei einem Ampel-Rennen zuerst das Redstone-Signal auslösen und anschließend den Start überqueren. Alle Teilnehmer erhalten dabei die gemeinsame Startzeit.
+Beim Spielerstart beginnt die Zeit beim Überqueren eines Start-Triggers. Beim Signalstart erhalten alle Teilnehmer die gemeinsame Signalzeit. Beim Ampelstart löst das Redstone-Signal den Countdown aus; nach der Freigabe beginnt der Lauf beim Überqueren der Startlinie. Ein Frühstart bricht die Ampelsequenz ab. Signal- und Ampelstarts erscheinen zusammen als Redstone-Rennen.
 
 Checkpoints müssen in der Reihenfolge ihrer Nummern durchfahren werden. Erst danach zählt das Überqueren der Ziellinie eine Runde. Nach der eingestellten Rundenanzahl ist der Lauf beendet.
 
@@ -54,6 +57,6 @@ Die laufende Zeit erscheint in der Bossbar, Zwischenzeiten an Checkpoints in der
 
 ### 4. Ergebnisse ansehen
 
-`/tt overview` öffnet die Strecken- und Ergebnisübersicht. `/tt topten Speedway` zeigt Ergebnisse normaler Rennen im Chat. Für Ampel-Rennen wird zusätzlich ein Datum angegeben. Syntax und weitere Befehle findest du in der [Befehlsübersicht](Befehle).
+`/tt overview` öffnet die Strecken- und Ergebnisübersicht. `/tt topten Speedway` zeigt normale Spielerstarts im Chat; mit Datum werden Redstone-Rennen von Signal- und Ampelstarts ausgewählt. Syntax und weitere Befehle findest du in der [Befehlsübersicht](Befehle).
 
 Mit `/tt help` erhältst du die Befehle, für die du berechtigt bist.

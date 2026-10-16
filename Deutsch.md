@@ -1,22 +1,28 @@
 # TrackTimer – Übersicht
 
+**Dokumentiert Version 1.3** · [Projekt auf GitHub](https://github.com/Leahcimkrob/TrackTimer)
+
 [Startseite und Sprachauswahl](Home) · [English overview](English)
 
 TrackTimer ist ein Paper-Plugin für Rennstrecken und Zeitrennen in Minecraft. Es erfasst Rundenzeiten und Checkpoint-Zeiten, verwaltet mehrere Strecken und zeigt Rennergebnisse in Bestenlisten und optionalen Hologrammen an.
 
-## Zwei Rennarten
+## Startmodi und Ergebnisse
 
-**Normale Rennen:** Jeder Spieler startet seinen eigenen Lauf beim Überqueren des Start-Triggers. Die Zeit beginnt für diesen Spieler zu zählen.
+**Spielerstart:** Jeder Spieler startet seinen eigenen Lauf beim Überqueren des Start-Triggers. Die Zeit beginnt für diesen Spieler zu zählen.
 
-**Ampel-Rennen:** Ein Redstone-Signal gibt den gemeinsamen Start frei. Spieler, die anschließend den Start-Trigger überqueren, erhalten die Startzeit des Signals. So lassen sich gemeinsame Rennen mit einer Ampelanlage durchführen.
+**Signalstart:** Ein Redstone-Signal gibt den gemeinsamen Start frei. Spieler, die anschließend den Start-Trigger überqueren, erhalten die Startzeit des Signals.
 
-Die Ergebnisse beider Rennarten werden getrennt ausgewertet.
+**Ampelstart:** Ein Redstone-Signal startet eine Ampelsequenz mit fünf Lichtern. Nach dem zufälligen Countdown wird der Start freigegeben. Wer vorher die Startlinie überquert, löst einen Frühstart aus und die Sequenz wird abgebrochen.
+
+Spielerstarts werden als normale Rennen ausgewertet. Signal- und Ampelstarts gehören gemeinsam zur Kategorie **Redstone-Rennen**. Ein Event kann zwischen den Startmodi umgestellt werden; die gespeicherten Ergebnisse bleiben ihrer Startart zugeordnet.
 
 ## Was bietet TrackTimer?
 
 - Mehrere Rennstrecken mit jeweils eigener Rundenanzahl.
 - Streckenverwaltung und Einstellungen über GUIs.
-- Werkzeuge zum Setzen von Start-, Checkpoint-, Ziel- und Redstone-Triggern direkt in der Welt.
+- Werkzeuge zum Setzen von Start-, Checkpoint-, Ziel-, Signal- und Ampeltriggern direkt in der Welt.
+- Redstone-Rennen nach Startzeit auswählen und in TopTen-GUIs, im Chat sowie in Ergebnis-Hologrammen ansehen.
+- Livehologramme für normale und Redstone-Rennen.
 - Mehrere Triggerblöcke für denselben Checkpoint, beispielsweise über die gesamte Streckenbreite.
 - Checkpoints in festgelegter Reihenfolge. Die Ziellinie zählt eine Runde erst nach allen erforderlichen Checkpoints.
 - Laufende Zeit in der Bossbar und Checkpoint-Zeiten in der Actionbar.

@@ -12,7 +12,7 @@ Alle Beispiele verwenden `/tt`, den Alias für `/tracktimer`. `<...>` kennzeichn
 | `/tt topten <event> [date [time]]` | Rennergebnisse im Chat anzeigen. | `tracktimer.command.topten` |
 | `/tt editor` | Streckenverwaltung öffnen. | `tracktimer.command.editor` |
 | `/tt config` | Einstellungs-GUI öffnen. | `tracktimer.command.config` |
-| `/tt create <event> <laps> <player\|signal>` | Strecke erstellen. | `tracktimer.command.create` |
+| `/tt create <event> <laps> <player\|signal\|traffic_light>` | Strecke erstellen. | `tracktimer.command.create` |
 | `/tt delete <event>` | Strecke löschen. | `tracktimer.command.delete` |
 | `/tt delete <event> <confirm\|cancel>` | Angefragten Vorgang bestätigen oder abbrechen. | `tracktimer.command.delete` |
 | `/tt reset <event>` | Rennergebnisse einer Strecke zurücksetzen. | `tracktimer.command.reset` |
@@ -26,9 +26,9 @@ Alle Beispiele verwenden `/tt`, den Alias für `/tracktimer`. `<...>` kennzeichn
 
 ## Rennarten und Datum
 
-Bei `topten` und `hologram add` werden **ohne Datum** normale Rennen ausgewählt (`is_redstone = 0`). **Mit Datum** werden Ampel-Rennen dieses Tages ausgewählt (`is_redstone = 1`). Eine optionale Uhrzeit grenzt die Auswahl auf einen bestimmten Start ein. Die Kategorien bleiben getrennt, unabhängig vom aktuell eingestellten Startmodus der Strecke.
+Bei `topten` und `hologram add` werden **ohne Datum** normale Spielerstarts ausgewählt (`is_redstone = 0`). **Mit Datum** werden Redstone-Rennen ausgewählt (`is_redstone = 1`): Signal- und Ampelstarts verwenden dieselbe Kategorie. Eine optionale Uhrzeit grenzt die Auswahl auf einen Start ein. Die gespeicherte Rennart bleibt dabei maßgeblich, auch wenn der Startmodus des Events später geändert wurde.
 
-Datumsformat: `YYYY-MM-DD`; Zeitformat: `HH:mm` oder `HH:mm:ss`, in der Zeitzone des Servers. Die Tab-Vervollständigung schlägt vorhandene Strecken und Startzeitpunkte von Ampel-Rennen vor.
+Datumsformat: `YYYY-MM-DD`; Zeitformat: `HH:mm` oder `HH:mm:ss`, in der Zeitzone des Servers. Die Tab-Vervollständigung schlägt vorhandene Events und Redstone-Startzeiten vor. In der Eventübersicht öffnet Linksklick bei Ampel-Events die Redstone-Auswahl; Shift-Linksklick öffnet die normalen TopTen.
 
 ```text
 /tt topten Speedway
@@ -39,11 +39,12 @@ Datumsformat: `YYYY-MM-DD`; Zeitformat: `HH:mm` oder `HH:mm:ss`, in der Zeitzone
 
 ## Strecken erstellen
 
-`laps` muss mindestens 1 sein. `player` steht für den individuellen Spielerstart, `signal` für den gemeinsamen Redstone-Start.
+`laps` muss mindestens 1 sein. `player` steht für den individuellen Spielerstart, `signal` für den gemeinsamen Redstone-Start und `traffic_light` für den Ampelstart.
 
 ```text
 /tt create Speedway 3 player
-/tt create Ampelstrecke 5 signal
+/tt create Signalstrecke 5 signal
+/tt create Ampelstrecke 5 traffic_light
 ```
 
 ## Löschen und Zurücksetzen

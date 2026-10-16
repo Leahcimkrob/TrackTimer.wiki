@@ -1,22 +1,28 @@
 # TrackTimer – Overview
 
+**Documents version 1.3** · [Project on GitHub](https://github.com/Leahcimkrob/TrackTimer)
+
 [Home and language selection](Home) · [Deutsche Übersicht](Deutsch)
 
 TrackTimer is a Paper plugin for race tracks and timed races in Minecraft. It records lap and checkpoint times, manages multiple tracks and displays race results through leaderboards and optional holograms.
 
-## Two race types
+## Start modes and results
 
-**Normal races:** Each player starts their own run by crossing a start trigger. Their timer starts at that moment.
+**Player start:** Each player starts an individual run by crossing a start trigger.
 
-**Redstone races:** A redstone signal starts a shared race. Players who then cross the start trigger receive the signal's start time. This supports group races using a traffic light system.
+**Signal start:** A redstone signal releases a shared start. Players who then cross the start trigger receive the signal's start time.
 
-Results from the two race types are evaluated separately.
+**Traffic-light start:** A redstone signal begins a sequence of five lights. After a randomized countdown, the start is released. Crossing the start line early causes a false start and aborts the sequence.
+
+Player starts are recorded as normal races. Signal and traffic-light starts share the **redstone races** results category. You can change an event's start mode; existing results remain classified by how each race started.
 
 ## What does TrackTimer offer?
 
 - Multiple tracks with their own lap counts.
 - Track management and settings through GUIs.
-- Tools for placing start, checkpoint, finish and redstone triggers directly in the world.
+- Tools for placing start, checkpoint, finish, signal and traffic-light triggers directly in the world.
+- Select redstone races by start time and view them in TopTen GUIs, chat and results holograms.
+- Live holograms for normal and redstone races.
 - Several trigger blocks for the same checkpoint, for example across the full width of a track.
 - Checkpoints in a defined order. The finish line only counts a lap once all required checkpoints have been reached.
 - A running timer in the boss bar and checkpoint times in the action bar.

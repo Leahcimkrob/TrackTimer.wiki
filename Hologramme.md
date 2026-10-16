@@ -8,9 +8,9 @@ Für Hologramme wird **CMI** oder **DecentHolograms** benötigt. Ohne einen verf
 
 ## Hologramm erstellen
 
-In der TopTen-GUI gibt es getrennte Buttons für normale Rennen und Ampel-Rennen. Der jeweilige Button gibt dir das Platzierungswerkzeug.
+In der TopTen-GUI gibt es getrennte Buttons für normale Rennen und Redstone-Rennen. Redstone umfasst Signal- und Ampelstarts. Der jeweilige Button gibt dir das Platzierungswerkzeug.
 
-Alternativ erhältst du es mit `/tt hologram add <event>` für normale Rennen oder `/tt hologram add <event> <datum> [uhrzeit]` für Ampel-Rennen. Datumsformat und Beispiele stehen in der [Befehlsübersicht](Befehle). Die Ergebnisse beider Rennarten bleiben getrennt.
+Alternativ erhältst du es mit `/tt hologram add <event>` für normale Spielerstarts oder `/tt hologram add <event> <datum> [uhrzeit]` für Redstone-Rennen. Signal- und Ampelstarts teilen sich diese Ergebniskategorie; normale Rennen bleiben getrennt. Datumsformat und Beispiele stehen in der [Befehlsübersicht](Befehle).
 
 Mit dem Platzierungswerkzeug wird zuerst die obere linke, dann die untere rechte Ecke einer Wandfläche markiert. Das Hologramm erscheint vor den Blöcken, bleibt fest ausgerichtet und wird an die markierte Fläche angepasst. Mehrere Hologramme derselben Strecke sind möglich, beispielsweise an der Strecke und am Eventspawn.
 
@@ -18,7 +18,7 @@ Die Hologramme werden in der TrackTimer-Datenbank gespeichert und nach abgeschlo
 
 ## Livehologramm
 
-Ein Livehologramm zeigt während eines laufenden Rennens die Teilnehmer mit Platzierung, Spielerkopf und Name, aktueller Runde und Gesamtzeit. Bei normalen Rennen wird ein Fahrer beim Überfahren eines Starttriggers erfasst. Bei Ampel-Rennen startet zuerst das Redstonesignal; anschließend erscheinen die Fahrer beim Überfahren eines aktivierten Starttriggers. Der Titel unterscheidet die beiden Modi.
+Ein Livehologramm zeigt während eines laufenden Rennens die Teilnehmer mit Platzierung, Spielerkopf und Name, aktueller Runde und Gesamtzeit. Bei normalen Rennen wird ein Fahrer beim Überfahren eines Starttriggers erfasst. Bei Signal- und Ampelstarts erscheint er beim Überqueren des aktivierten Starts. Beide Modi verwenden gemeinsam den Titel „Redstone-Start-Rennen“.
 
 Die Reihenfolge richtet sich nach dem Rennfortschritt: Fahrer mit mehr absolvierten Runden stehen vorne. Der Starttrigger markiert den Beginn des Rennens beziehungsweise den Einstieg des Fahrers ins Ampelrennen. Das Überqueren des Zieltriggers schließt eine Runde ab und erhöht den Rundenzähler. Bei gleicher Rundenzahl liegt der Fahrer vorne, der den weiter fortgeschrittenen Checkpoint erreicht hat. Haben mehrere Fahrer denselben Checkpoint in derselben Runde erreicht, zählt, wer den jeweiligen Fortschritt zuerst erzielt hat. Die Zeit am Start- oder Zieltrigger dient dabei als Fortschrittszeit, wenn noch kein Checkpoint der aktuellen Runde erreicht wurde.
 
