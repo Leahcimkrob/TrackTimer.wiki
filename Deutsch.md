@@ -1,6 +1,6 @@
 # TrackTimer – Übersicht
 
-**Dokumentiert Version 1.3** · [Projekt auf GitHub](https://github.com/Leahcimkrob/TrackTimer)
+**Dokumentiert Version 1.31** · [Projekt auf GitHub](https://github.com/Leahcimkrob/TrackTimer)
 
 [Startseite und Sprachauswahl](Home) · [English overview](English)
 
